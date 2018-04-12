@@ -23,3 +23,5 @@ Welcome to the vue_project wiki!
         生成数据，拦截js请求
         模拟后端数据返回，前段独立开发
         npm install mockjs --save 注意没有点
+        
+        | '@url(1,n)'
