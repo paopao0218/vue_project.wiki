@@ -19,3 +19,6 @@ Welcome to the vue_project wiki!
                    
               }
            )  
+      3:mock.js
+        生成数据，拦截js请求
+        模拟后端数据返回，前段独立开发
