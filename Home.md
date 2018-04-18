@@ -25,3 +25,7 @@ Welcome to the vue_project wiki!
         npm install mockjs --save 注意没有点
         
         | '@url(1,n)'
+
+
+     4:使用$http.get 方法
+        需要引入vue-resource方法使用
